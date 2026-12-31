@@ -8,7 +8,7 @@ cut off when the river straightens. A fork managed with Oxbow works the same way
 beside upstream, and each change leaves once upstream has it. An empty oxbow is the goal.
 
 **Status: being designed.** Nothing is released yet. The first implementation is being extracted from
-`eng/lake/Lake.Stack` in [rtkelly-labs/parquet-dotnet](https://github.com/rtkelly-labs/parquet-dotnet), whose
+`eng/lake/Lake.Stack` in [umbound/Lake.Parquet](https://github.com/umbound/Lake.Parquet), whose
 Lake.Parquet fork is the first to run on Oxbow ([roadmap](docs/roadmap.md)).
 
 ## What it does

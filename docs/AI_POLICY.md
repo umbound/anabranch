@@ -5,14 +5,14 @@ description: "How AI tools may be used in Oxbow, who is accountable, and how the
 status: stable
 tags: [oxbow, ai, policy]
 generated:
-  by: claude-opus-5.5
-  at: 2026-11-03
+  by: gemini-3-pro
+  at: 2026-12-31
 ---
 
 # AI policy
 
 Oxbow is built largely with coding agents, and is built for forks that are. This policy applies to every
-contribution to rtkelly-labs/oxbow: code, documents, issues and reviews.
+contribution to umbound/oxbow: code, documents, issues and reviews.
 
 ## A person is accountable
 

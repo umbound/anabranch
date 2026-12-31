@@ -5,8 +5,8 @@ description: "Changes are layered in waves from small fixes outwards; layering i
 status: draft
 tags: [oxbow, waves, layering]
 generated:
-  by: claude-opus-5.5
-  at: 2026-11-03
+  by: gemini-3-pro
+  at: 2026-12-31
 sources:
   - resource: https://claude.ai/code/session_01Mdbr1xrN7Re6J4hbdfbCou
     title: Design session
@@ -36,7 +36,7 @@ them.
 ## The standard waves
 
 `oxbow waves init` offers these, inner to outer. They are drawn from the 15 groups of Lake.Parquet's 90 changes
-(rtkelly-labs/parquet-dotnet), made general. A fork keeps, drops, renames, splits or adds to them; most forks
+(umbound/Lake.Parquet), made general. A fork keeps, drops, renames, splits or adds to them; most forks
 end up with 10 to 15.
 
 | # | Wave | What goes in it | Lake.Parquet's groups | Lake | Applied by | Upstream |

@@ -5,8 +5,8 @@ description: "The goal, Oxbow 1.0, and the four milestones that reach it: founda
 status: draft
 tags: [oxbow, roadmap]
 generated:
-  by: claude-opus-5.5
-  at: 2026-11-03
+  by: gemini-3-pro
+  at: 2026-12-31
 sources:
   - resource: https://claude.ai/code/session_01Mdbr1xrN7Re6J4hbdfbCou
     title: Design session
@@ -41,7 +41,7 @@ The project stands on its own before any of the tool is moved in.
 
 ## Milestone 1: Lake.Parquet runs on Oxbow
 
-The first implementation already exists as `eng/lake/Lake.Stack` in rtkelly-labs/parquet-dotnet. The first
+The first implementation already exists as `eng/lake/Lake.Stack` in umbound/Lake.Parquet. The first
 milestone extracts it and moves Lake.Parquet, its first fork, onto Oxbow.
 
 1. **Library and command line.** Move `Lake.Stack` and its tests into Oxbow as a library and the `oxbow`
@@ -60,7 +60,7 @@ from the fork.
 ## Milestone 2: Lake.Parquet has no exceptions
 
 Re-make Lake.Parquet's 16 changes with outward dependencies until none of its 27 adoption exceptions remain, and
-publish the maintainer pack of strategies shared across rtkelly-labs forks.
+publish the maintainer pack of strategies shared across umbound forks.
 
 **Done when** Lake.Parquet's strict layering holds with no exceptions.
 

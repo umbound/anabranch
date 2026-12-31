@@ -5,11 +5,16 @@ description: "What changed in the Oxbow documents, by date."
 status: stable
 tags: [oxbow, log]
 generated:
-  by: claude-opus-5.5
-  at: 2026-11-03
+  by: gemini-3-pro
+  at: 2026-12-31
 ---
 
 # Log
+
+## 2026-12-31
+
+- Migrated repository, policy, security-reporting, and schema references from `rtkelly-labs` to `umbound`
+  following the GitHub organization transfer.
 
 ## 2026-11-03
 

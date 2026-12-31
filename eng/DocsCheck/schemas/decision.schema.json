@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/rtkelly-labs/oxbow/eng/DocsCheck/schemas/decision.schema.json",
+  "$id": "https://github.com/umbound/oxbow/eng/DocsCheck/schemas/decision.schema.json",
   "title": "A decision: what was decided, when, by whom, and why",
   "$ref": "common.schema.json",
   "required": [
