@@ -5,7 +5,7 @@ description: "What changed in the Oxbow documents, by date."
 status: stable
 tags: [oxbow, log]
 generated:
-  by: gemini-antigravity
+  by: gemini-3-pro
   at: 2026-12-31
 ---
 

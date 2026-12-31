@@ -5,7 +5,7 @@ description: "How to report a vulnerability in Oxbow privately."
 status: stable
 tags: [oxbow, security]
 generated:
-  by: gemini-antigravity
+  by: gemini-3-pro
   at: 2026-12-31
 ---
 
@@ -18,7 +18,7 @@ Oxbow has not been released yet. Once it has, the latest release is supported.
 ## Reporting a vulnerability
 
 Do not open a public issue. Report it privately through GitHub's
-[private vulnerability reporting](https://github.com/umbound/anabranch/security/advisories/new), or by email to
+[private vulnerability reporting](https://github.com/umbound/oxbow/security/advisories/new), or by email to
 `ryan@ryankelly.dev`, with steps to reproduce it and any proof of concept. You will get an acknowledgement within
 48 hours.
 

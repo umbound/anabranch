@@ -5,7 +5,7 @@ description: "Changes are layered in waves from small fixes outwards; layering i
 status: draft
 tags: [oxbow, waves, layering]
 generated:
-  by: gemini-antigravity
+  by: gemini-3-pro
   at: 2026-12-31
 sources:
   - resource: https://claude.ai/code/session_01Mdbr1xrN7Re6J4hbdfbCou

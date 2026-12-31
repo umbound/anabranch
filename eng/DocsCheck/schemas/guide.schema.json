@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/umbound/anabranch/eng/DocsCheck/schemas/guide.schema.json",
+  "$id": "https://github.com/umbound/oxbow/eng/DocsCheck/schemas/guide.schema.json",
   "title": "A guide for contributors",
   "$ref": "common.schema.json",
   "required": [],

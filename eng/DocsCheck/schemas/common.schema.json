@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/umbound/anabranch/eng/DocsCheck/schemas/common.schema.json",
+  "$id": "https://github.com/umbound/oxbow/eng/DocsCheck/schemas/common.schema.json",
   "title": "Frontmatter every Oxbow document carries (OKF 0.2)",
   "type": "object",
   "required": ["type", "title", "description", "status", "tags", "generated"],
