@@ -5,8 +5,8 @@ description: "The goal, Oxbow 1.0, and the four milestones that reach it: founda
 status: draft
 tags: [oxbow, roadmap]
 generated:
-  by: claude-opus-5.5
-  at: 2026-11-03
+  by: gemini-antigravity
+  at: 2026-12-31
 sources:
   - resource: https://claude.ai/code/session_01Mdbr1xrN7Re6J4hbdfbCou
     title: Design session

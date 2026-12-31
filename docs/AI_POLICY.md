@@ -5,8 +5,8 @@ description: "How AI tools may be used in Oxbow, who is accountable, and how the
 status: stable
 tags: [oxbow, ai, policy]
 generated:
-  by: claude-opus-5.5
-  at: 2026-11-03
+  by: gemini-antigravity
+  at: 2026-12-31
 ---
 
 # AI policy

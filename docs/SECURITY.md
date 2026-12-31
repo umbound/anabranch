@@ -5,8 +5,8 @@ description: "How to report a vulnerability in Oxbow privately."
 status: stable
 tags: [oxbow, security]
 generated:
-  by: claude-opus-5.5
-  at: 2026-11-03
+  by: gemini-antigravity
+  at: 2026-12-31
 ---
 
 # Security policy
