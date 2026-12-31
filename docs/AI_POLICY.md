@@ -12,7 +12,7 @@ generated:
 # AI policy
 
 Oxbow is built largely with coding agents, and is built for forks that are. This policy applies to every
-contribution to rtkelly-labs/oxbow: code, documents, issues and reviews.
+contribution to umbound/anabranch: code, documents, issues and reviews.
 
 ## A person is accountable
 

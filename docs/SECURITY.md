@@ -18,7 +18,7 @@ Oxbow has not been released yet. Once it has, the latest release is supported.
 ## Reporting a vulnerability
 
 Do not open a public issue. Report it privately through GitHub's
-[private vulnerability reporting](https://github.com/rtkelly-labs/oxbow/security/advisories/new), or by email to
+[private vulnerability reporting](https://github.com/umbound/anabranch/security/advisories/new), or by email to
 `ryan@ryankelly.dev`, with steps to reproduce it and any proof of concept. You will get an acknowledgement within
 48 hours.
 
